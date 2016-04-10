@@ -47,12 +47,7 @@
 
 <title> metallica home </title>
 
-
-
-
-	
-	
-	<body bgcolor="#000000"  leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+<body bgcolor="#000000"  leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
 
 	<table height="100%" width="100%" border="0" cellspacing="0" cellpadding="0">
  	<tr>
@@ -63,13 +58,8 @@
 				<td align="center" valign="middle"> <img src="http://s3images.coroflot.com/user_files/individual_files/original_405564_ACf62SimiUdAO3JLRQsm1RzK4.jpg" alt="HTML Icon" style= width:1000px;height:343px;"></td>
 			</tr>
  			<div id="cp_widget_c4c808e2-86f7-407e-b975-500344f1f876">...</div><script type="text/javascript">
-var cpo = []; cpo["_object"] ="cp_widget_c4c808e2-86f7-407e-b975-500344f1f876"; cpo["_fid"] = "AEDA7YtWdWVz";
-var _cpmp = _cpmp || []; _cpmp.push(cpo);
-(function() { var cp = document.createElement("script"); cp.type = "text/javascript";
-cp.async = true; cp.src = "//www.cincopa.com/media-platform/runtime/libasync.js";
-var c = document.getElementsByTagName("script")[0];
-c.parentNode.insertBefore(cp, c); })(); </script><noscript>Powered by Cincopa <a href='http://www.cincopa.com/video-hosting'>Video Hosting</a> for Business solution.<span>New Gallery 2016/4/10</span></noscript>
-			<tr>
+
+<tr>
 				<td align="center" valign="middle" width="50"> 
 
 					<div id="menu">
@@ -90,16 +80,8 @@ c.parentNode.insertBefore(cp, c); })(); </script><noscript>Powered by Cincopa <a
  			<tr>
 			<table width="1000" border="3" cellspacing="0" cellpadding="0" bgcolor="#FFFFFF">
 				<td align="center" valign="middle" width="0"> 
-				
-<div id="cp_widget_15a403e4-0277-4674-845b-bc32461e8c13">...</div><script type="text/javascript">
-var cpo = []; cpo["_object"] ="cp_widget_15a403e4-0277-4674-845b-bc32461e8c13"; cpo["_fid"] = "AcHAHatzd6Jn";
-var _cpmp = _cpmp || []; _cpmp.push(cpo);
-(function() { var cp = document.createElement("script"); cp.type = "text/javascript";
-cp.async = true; cp.src = "//www.cincopa.com/media-platform/runtime/libasync.js";
-var c = document.getElementsByTagName("script")[0];
-c.parentNode.insertBefore(cp, c); })(); </script><noscript>Powered by Cincopa <a href='http://www.cincopa.com/video-hosting'>Video Hosting</a> for Business solution.<span>MetallicA Pics</span><span>pictures</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 575</span><span>height</span><span> 720</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 720</span><span>height</span><span> 521</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 712</span><span>height</span><span> 720</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 700</span><span>height</span><span> 467</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 720</span><span>height</span><span> 540</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 500</span><span>height</span><span> 681</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 476</span><span>height</span><span> 720</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 720</span><span>height</span><span> 503</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 337</span><span>height</span><span> 480</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 720</span><span>height</span><span> 450</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 485</span><span>height</span><span> 720</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 720</span><span>height</span><span> 470</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 720</span><span>height</span><span> 716</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 500</span><span>height</span><span> 565</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 180</span><span>height</span><span> 299</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 626</span><span>height</span><span> 410</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 1191</span><span>height</span><span> 670</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 550</span><span>height</span><span> 450</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 500</span><span>height</span><span> 333</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 686</span><span>height</span><span> 254</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 550</span><span>height</span><span> 448</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 497</span><span>height</span><span> 500</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 452</span><span>height</span><span> 302</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>height</span><span> 768</span><span>width</span><span> 1024</span><span>orientation</span><span> 1</span><span>camerasoftware</span><span> Adobe Photoshop 7.0</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 1600</span><span>height</span><span> 1200</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 1191</span><span>height</span><span> 670</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 1000</span><span>height</span><span> 800</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>height</span><span> 227</span><span>width</span><span> 596</span><span>camerasoftware</span><span> picnik.com</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>height</span><span> 1080</span><span>width</span><span> 1920</span><span>orientation</span><span> 1</span><span>camerasoftware</span><span> Adobe Photoshop CS5 </span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 634</span><span>height</span><span> 345</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 1366</span><span>height</span><span> 768</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 500</span><span>height</span><span> 588</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 800</span><span>height</span><span> 539</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 500</span><span>height</span><span> 333</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 624</span><span>height</span><span> 422</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 600</span><span>height</span><span> 900</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 1280</span><span>height</span><span> 800</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 1280</span><span>height</span><span> 800</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 600</span><span>height</span><span> 480</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 374</span><span>height</span><span> 600</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 371</span><span>height</span><span> 600</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 470</span><span>height</span><span> 357</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 371</span><span>height</span><span> 600</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 600</span><span>height</span><span> 393</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 600</span><span>height</span><span> 337</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 600</span><span>height</span><span> 337</span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>height</span><span> 800</span><span>width</span><span> 960</span><span>orientation</span><span> 1</span><span>camerasoftware</span><span> Adobe Photoshop CS3 </span><span>originaldate</span><span> 1/1/0001 6:00:00 AM</span><span>width</span><span> 720</span><span>height</span><span> 479</span></noscript>
 
- </td>
+</td>
 			</tr>
  			<tr>
 				<td align="center"> 
@@ -132,17 +114,4 @@ c.parentNode.insertBefore(cp, c); })(); </script><noscript>Powered by Cincopa <a
 	</tr>
 	</table>
 
-
-	
- 
-
-
-</body>
-
-</html> 
-
-
-
-
-
-			
+</html>
